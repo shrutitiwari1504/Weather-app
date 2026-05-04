@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AajKa Mausam</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="effects-wrapper">
+    <div id="rain"></div>
+    <div id="snow"></div>
+    <div id="cloud-layer"></div> <div id="sun-glare">
+      <div class="lens-flare"></div>
+      <div class="lens-flare small"></div>
+    </div>
+  </div>
+
+  <div class="search-bar">
+    <input type="text" id="cityInput" placeholder="Enter city...">
+    <button onclick="searchWeather()">Search</button>
+  </div>
+
+  <div class="modes">
+    <button onclick="setMode('Clear')">☀️</button>
+    <button onclick="setMode('Clouds')">☁️</button>
+    <button onclick="setMode('Rain')">🌧️</button>
+    <button onclick="setMode('Snow')">❄️</button>
+    <button onclick="setMode('Thunderstorm')">⚡</button>
+  </div>
+
+  <div class="app">
+    <h1 id="cityName">--</h1>
+    <p id="date">--</p>
+    <div class="temp"><span id="temp">--</span>°</div>
+    <p id="weather" style="text-transform: capitalize;">--</p>
+    <div class="info">
+      <div>Feels: <span id="feels">--</span>°</div>
+      <div>Humidity: <span id="humidity">--</span></div>
+      <div>Wind: <span id="wind">--</span></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
